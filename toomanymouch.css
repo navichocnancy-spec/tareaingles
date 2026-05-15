@@ -1,0 +1,573 @@
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f8fbff;
+    color: #2b2b2b;
+    padding: 20px 60px;
+}
+
+
+
+header{
+    width: 100%;
+    background: rgb(203, 196, 242);
+    border-radius: 20px;
+    padding: 18px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 15px;
+    z-index: 1000;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #000000;
+    font-weight: bold;
+}
+
+nav{
+    display: flex;
+    gap: 35px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #2b2b2b;
+    font-weight: 500;
+    position: relative;
+}
+
+nav a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #ba86d6;
+    transition: 0.4s;
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+
+.menu-btn{
+    border: none;
+    background: #e7ccff;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+
+.hero{
+    min-height: 90vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 50px;
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.subtitle{
+    font-family: 'Great Vibes', cursive;
+    color: #00004d;
+    font-size: 42px;
+}
+
+.hero-text h1{
+    font-family: 'Playfair Display', serif;
+    font-size: 75px;
+    margin: 10px 0;
+}
+
+.hero-text p{
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.hero-buttons{
+    display: flex;
+    gap: 20px;
+}
+
+.btn{
+    text-decoration: none;
+    background: #7a4dff;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+.btn:hover{
+    transform: translateY(-5px);
+}
+
+.btn-outline{
+    background: transparent;
+    border: 2px solid #0c008d;
+    color: #000000;
+}
+
+.hero-image img{
+    width: 420px;
+    border-radius: 25px;
+
+    animation: float 4s ease-in-out infinite;
+
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+@keyframes float{
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+
+
+.grammar-section,
+.enough-section,
+.tables-section{
+    margin-top: 100px;
+}
+
+.center{
+    display: block;
+    text-align: center;
+}
+
+.center-title{
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    margin-top: 10px;
+}
+
+.center-text{
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 50px;
+    color: #555;
+}
+
+
+
+.grammar-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.grammar-card{
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+
+    transition: 0.4s;
+}
+
+.grammar-card:hover{
+    transform: translateY(-10px);
+}
+
+.grammar-card h3{
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #2f028b;
+}
+
+.grammar-card p{
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.grammar-card ul{
+    margin-left: 20px;
+}
+
+.grammar-card ul li{
+    margin-bottom: 10px;
+}
+
+.example{
+    margin-top: 20px;
+    background: #cec3ff;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+
+
+.enough-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+
+.enough-box{
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+
+    transition: 0.4s;
+}
+
+.enough-box:hover{
+    transform: scale(1.03);
+}
+
+.enough-box h3{
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #974dff;
+    margin-bottom: 20px;
+}
+
+.enough-box p{
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.enough-example{
+    background: #d7cff9;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+
+.tables-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+
+.table-box{
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.table-box h3{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 35px;
+    font-family: 'Playfair Display', serif;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th{
+    background: #cca7f7;
+    color: white;
+    padding: 15px;
+}
+
+table td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover{
+    background: #dadafa;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top: 100px;
+    text-align: center;
+    padding: 40px;
+}
+
+footer h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #000000;
+}
+
+footer p{
+    margin-top: 10px;
+    color: #555;
+}
+
+
+.fade-up{
+    animation: fadeUp 1s ease;
+}
+
+.fade-left{
+    animation: fadeLeft 1s ease;
+}
+
+.fade-right{
+    animation: fadeRight 1s ease;
+}
+
+.delay1{
+    animation-delay: 0.3s;
+}
+
+.delay2{
+    animation-delay: 0.6s;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeLeft{
+    from{
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeRight{
+    from{
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+@media(max-width: 992px){
+
+    body{
+        padding: 20px;
+    }
+
+    header{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text{
+        width: 100%;
+    }
+
+    .hero-buttons{
+        justify-content: center;
+    }
+
+    .grammar-container{
+        grid-template-columns: 1fr;
+    }
+
+    .enough-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .tables-container{
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1{
+        font-size: 55px;
+    }
+
+    .center-title{
+        font-size: 40px;
+    }
+
+    .hero-image img{
+        width: 100%;
+    }
+}
+
+/* ================= FLIP CARDS SECTION ================= */
+
+.flip-section{
+    margin-top: 120px;
+}
+
+.flip-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+
+
+.flip-card{
+    background: transparent;
+    width: 100%;
+    height: 320px;
+    perspective: 1000px;
+}
+
+.flip-card-inner{
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+
+
+.flip-card:hover .flip-card-inner{
+    transform: rotateY(180deg);
+}
+
+
+.flip-card-front,
+.flip-card-back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    border-radius: 25px;
+
+    backface-visibility: hidden;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+
+    padding: 30px;
+}
+
+
+.flip-card-front{
+    background: linear-gradient(135deg,#d7a5e7,#abc1fa);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.flip-card-front h3{
+    font-size: 38px;
+    margin-bottom: 15px;
+
+    font-family: 'Playfair Display', serif;
+}
+
+.flip-card-front p{
+    font-size: 24px;
+    opacity: 0.9;
+}
+
+/* BACK */
+
+.flip-card-back{
+    background: white;
+    transform: rotateY(180deg);
+
+    overflow-y: auto;
+}
+
+.flip-card-back h4{
+    color: #210f85;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    font-size: 20px;
+}
+
+.flip-card-back p{
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+
+
+@media(max-width:1200px){
+
+    .flip-grid{
+        grid-template-columns: repeat(3,1fr);
+    }
+
+}
+
+@media(max-width:900px){
+
+    .flip-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:600px){
+
+    .flip-grid{
+        grid-template-columns: 1fr;
+    }
+
+}
+
